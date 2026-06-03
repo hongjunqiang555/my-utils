@@ -1,0 +1,48 @@
+{
+  "name": "@hongjunqiang555/my-utils",
+  "version": "1.0.0",
+  "description": "A collection of practical TypeScript utility functions — deepClone, debounce, randomId and more.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "utils",
+    "utilities",
+    "typescript",
+    "deep-clone",
+    "debounce",
+    "random-id",
+    "toolkit"
+  ],
+  "author": "hongjunqiang555 <hongjunqiang555@163.com>",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hongjunqiang555/my-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hongjunqiang555/my-utils/issues"
+  },
+  "homepage": "https://github.com/hongjunqiang555/my-utils#readme",
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  }
+}
